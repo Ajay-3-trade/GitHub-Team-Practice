@@ -1,0 +1,5 @@
+PATIENT MANAGEMENT
+
+1. Patient Registration
+2. Patient Profile
+3. Medical History
